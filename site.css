@@ -36,8 +36,7 @@
 
 .kicker {
   display: flex; align-items: center; gap: var(--sp-2);
-  font-size: var(--fs-micro); font-weight: 600; letter-spacing: .14em;
-  color: var(--ink-faint); margin: 0 0 var(--sp-3);
+  font-size: var(--fs-micro); font-weight: 650; letter-spacing: .06em; margin: 0 0 var(--sp-3);
 }
 
 .kicker::before {
@@ -55,7 +54,7 @@
 
 .lede {
   color: var(--ink-mid); font-size: var(--lede); line-height: var(--lede-lh);
-  max-width: 60ch; margin: 0;
+  max-width: var(--measure-wide); margin: 0;
 }
 
 .section { padding-block: var(--section-pad); border-top: 1px solid var(--line); }
@@ -253,8 +252,8 @@ td a:hover { color: var(--accent, var(--brand)); }
 }
 .fx-entry-lead {
   margin: 0 0 var(--sp-5);
-  font-size: var(--fs-md);
-  line-height: var(--lh-body);
+  font-size: var(--lede);
+  line-height: 1.58;
   color: var(--ink-mid);
 }
 .fx-entry-sec { margin: var(--sp-5) 0; }
