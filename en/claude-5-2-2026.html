@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Introducing Claude Fable 5.2 and Claude Mythos 5.2 | AI…</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/papers.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Introducing Claude Fable 5.2 and Claude Mythos 5.2 | AI…","description":"Problem: Fable 5.2 and Mythos 5.2 share one underlying model — why split them, and where is the safety boundary? Where the evidence sits: the official…","url":"https://papers.specul.com/en/claude-5-2-2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/claude-5-2-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/claude-5-2-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,7 +100,7 @@
 <div class="fx-top"><span class="fx-badge">Alignment</span></div>
 <h1>Introducing Claude Fable 5.2 and Claude Mythos 5.2</h1>
 <p class="fx-entry-lead">Problem: Fable 5.2 and Mythos 5.2 share one underlying model — why split them, and where is the safety boundary?<br/>Where the evidence sits: the official announcement says Fable carries cyber and biology classifiers that block most high-risk cyber tasks; Mythos is limited to vetted organizations and focuses on cybersecurity engineering; both share one underlying model, with a separate system card.<br/>What the authors say about limits: safety conclusions come from Anthropic’s own prerelease testing and internal evaluations, with no independent third-party reproduction; some capabilities, such as accelerating AI research, were deliberately limited during training and perform only at Opus 5.5 level.<br/>What it does not claim: an unguarded “stronger model”; that every organization can use Mythos; that it is open for all cyber offence and defence tasks.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>发布 / release</dt><dd>2026-11-09（官方发布页）</dd></div><div><dt>档位 / tiers</dt><dd>Fable 5.2（带网络安全/生物安全护栏）/ Mythos 5.2（仅验证机构）</dd></div><div><dt>安全评测 / safety evals</dt><dd>预发布测试 + 内部评测（官方口径）</dd></div><div><dt>证据位置 / evidence</dt><dd>发布页 Safety and alignment / Safeguards 段</dd></div><div><dt>复现状态 / reproduction</dt><dd>未复现（只读官方发布页）</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Release</dt><dd>2026-11-09 (official release page)</dd></div><div><dt>Tiers / tiers</dt><dd>Fable 5.2 (with cybersecurity/biosafety guardrails) / Mythos 5.2 (institution-only verification).</dd></div><div><dt>safety evaluations / safety evals</dt><dd>Pre-release testing + internal evaluation (official stance)</dd></div><div><dt>Evidence location</dt><dd>release page Safety and alignment / Safeguards section</dd></div><div><dt>Reproduction status</dt><dd>Not reproduced (only read official release page)</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener">https://www.anthropic.com/claude-fable-and-mythos-5-2</a></figcaption>
@@ -156,7 +156,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
