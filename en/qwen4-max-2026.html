@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Qwen4-Max: Alibaba’s New Flagship Model | AI Papers</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/papers.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Qwen4-Max: Alibaba’s New Flagship Model | AI Papers","description":"Problem: what are Qwen4-Max’s scale, context, modalities and open-weight path? Where the evidence sits: the Alibaba Group release states 2.4T total…","url":"https://papers.specul.com/en/qwen4-max-2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/qwen4-max-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/qwen4-max-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,21 +100,21 @@
 <div class="fx-top"><span class="fx-badge">Scaling laws</span></div>
 <h1>Qwen4-Max: Alibaba’s New Flagship Model</h1>
 <p class="fx-entry-lead">Problem: what are Qwen4-Max’s scale, context, modalities and open-weight path?<br/>Where the evidence sits: the Alibaba Group release states 2.4T total parameters, 71B active per token (25% fewer than Qwen3.8-Max), native vision and a 1M-token context; the same page confirms availability on QwenCloud / API / QwenWork / QwenStudio and says smaller Qwen4 models will be released as open weights.<br/>What the authors say about limits: the release does not disclose training data, compute, full evaluation protocols or failure cases; Code Arena and Work360 results are vendor figures, not independently reproduced; "smaller open-weight models" is a plan, not a shipped release.<br/>What it does not claim: a position in independent third-party evaluation; that every task benefits from 2.4T scale; that the entire Qwen4 line is already open-source.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>发布 / release</dt><dd>2026-11-16（阿里巴巴集团新闻稿）</dd></div><div><dt>规模 / scale</dt><dd>2.4T 总参；71B 激活 / token</dd></div><div><dt>上下文 / context</dt><dd>1,000,000 tokens</dd></div><div><dt>模态 / modality</dt><dd>原生视觉 + 文本</dd></div><div><dt>入口 / access</dt><dd>QwenCloud、API、QwenWork、QwenStudio</dd></div><div><dt>开放权重 / open weights</dt><dd>较小 Qwen4 模型将陆续发布（计划）</dd></div><div><dt>复现状态 / reproduction</dt><dd>未复现（只读官方新闻稿）</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Release</dt><dd>November 16, 2026 (Alibaba Group Press Release)</dd></div><div><dt>Scale</dt><dd>2.4T total params; 71B activation / token</dd></div><div><dt>Context</dt><dd>1,000,000 tokens</dd></div><div><dt>Modality / modality</dt><dd>Native vision + text</dd></div><div><dt>Access / access</dt><dd>QwenCloud、API、QwenWork、QwenStudio</dd></div><div><dt>Open weights</dt><dd>Smaller Qwen4 models will be released gradually (planned)</dd></div><div><dt>Reproduction status</dt><dd>Not reproduced (only read official press release)</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
-<blockquote>阿里巴巴集团正式发布 Qwen4-Max</blockquote>
+<blockquote>Alibaba Group officially released Qwen4-Max</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://www.alibabagroup.com/document-2060139246777270272" rel="noopener">https://www.alibabagroup.com/document-2060139246777270272</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>新模型总参数达 2.4 万亿，具备原生视觉能力，支持长达 100 万个 token 的上下文窗口</blockquote>
+<blockquote>The new model has 2.4 trillion parameters, native vision capabilities, supports context windows up to 1 million tokens.</blockquote>
 <figcaption><span class="fx-ev-n">2</span> <a href="https://www.alibabagroup.com/document-2060139246777270272" rel="noopener">https://www.alibabagroup.com/document-2060139246777270272</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>每个 token 仅激活 710 亿个参数，较 Qwen3.8-Max 少25%</blockquote>
+<blockquote>Each token only activates 71 billion parameters, 25% less than Qwen3.8-Max</blockquote>
 <figcaption><span class="fx-ev-n">3</span> <a href="https://www.alibabagroup.com/document-2060139246777270272" rel="noopener">https://www.alibabagroup.com/document-2060139246777270272</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>Qwen4 系列中规模较小的开放权重模型亦将于短期内向全球开发者发布。</blockquote>
+<blockquote>Smaller open-weight models in the Qwen4 series will also be released to developers worldwide in the short term.</blockquote>
 <figcaption><span class="fx-ev-n">4</span> <a href="https://www.alibabagroup.com/document-2060139246777270272" rel="noopener">https://www.alibabagroup.com/document-2060139246777270272</a></figcaption>
 </figure></section>
 <section class="fx-entry-sec"><h2>Source and licence</h2>
@@ -160,7 +160,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Fast Inference from Transformers via Speculative Decoding…</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/papers.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Fast Inference from Transformers via Speculative Decoding…","description":"Problem: autoregressive decoding is serial — decoding K tokens takes K serial runs of the large model; can it be accelerated without changing the…","url":"https://papers.specul.com/en/leviathan-2023-speculative-decoding.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/leviathan-2023-speculative-decoding.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/leviathan-2023-speculative-decoding.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,7 +100,7 @@
 <div class="fx-top"><span class="fx-badge">Efficiency</span></div>
 <h1>Fast Inference from Transformers via Speculative Decoding</h1>
 <p class="fx-entry-lead">Problem: autoregressive decoding is serial — decoding K tokens takes K serial runs of the large model; can it be accelerated without changing the architecture, retraining, or the output distribution.<br/>Where the evidence sits: the abstract reports 2X-3X acceleration on T5-XXL vs the standard T5X implementation with identical outputs; the measurements are in Section 4.1, Table 2 — a single TPU-v4, batch size 1, T5-XXL (11B) as target with T5-small/base/large as approximation models, on WMT EnDe translation and CNNDM summarization; the limits are in Section 6, Discussion.<br/>What the authors say about limits: the paper states "latency is improved through increased concurrency at the cost of an increased number of arithmetic operations", hence "our method is not helpful for configurations where additional computation resources are not available"; it also notes "We tested speculative decoding only in the text modality", and the beam-search analysis is left to future work (Appendix A.4).<br/>What it does not claim: the paper does not claim fewer total arithmetic operations — rejected guesses waste computation and total operations may rise, and the speed-up presupposes spare compute (e.g. memory bandwidth as the bottleneck); the 2X-3X figure is specific to batch size 1 on one TPU-v4 against the T5X implementation and does not automatically transfer to batched serving or other hardware; no results are claimed for other modalities.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>证据位置 / evidence</dt><dd>摘要；Section 4.1 Table 2（单 TPU-v4、batch size 1）；Section 6 Discussion</dd></div><div><dt>T5-XXL 加速 / speedup</dt><dd>2X-3X（对比标准 T5X 实现，输出不变）</dd></div><div><dt>EnDe 翻译 / translation</dt><dd>2.6X（temp=1）/ 3.4X（temp=0）</dd></div><div><dt>CNNDM 摘要 / summarization</dt><dd>2.3X（temp=1）/ 3.1X（temp=0）</dd></div><div><dt>测量设置 / setup</dt><dd>batch size 1，单张 TPU-v4</dd></div><div><dt>复现状态 / reproduction</dt><dd>未复现</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Evidence location</dt><dd>Summary; Section 4.1 Table 2 (single TPU-v4, batch size 1); Section 6 Discussion</dd></div><div><dt>T5-XXL speedup</dt><dd>2X-3X (compared to standard T5X implementation, output unchanged)</dd></div><div><dt>EnDe translation</dt><dd>2.6X（temp=1）/ 3.4X（temp=0）</dd></div><div><dt>CNNDM summary / summarization</dt><dd>2.3X（temp=1）/ 3.1X（temp=0）</dd></div><div><dt>Measurement Setup</dt><dd>batch size 1, single TPU-v4</dd></div><div><dt>Reproduction status</dt><dd>Not reproduced</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://ar5iv.labs.arxiv.org/html/2211.17192" rel="noopener">https://ar5iv.labs.arxiv.org/html/2211.17192</a></figcaption>
@@ -160,7 +160,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

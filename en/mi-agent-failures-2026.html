@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Can Mechanistic Interpretability Help Explain LLM Agent…</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/papers.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Can Mechanistic Interpretability Help Explain LLM Agent…","description":"Problem: MI has progressed in explaining internal LLM computation but has not demonstrated comparable success in explaining LLM-agent decision failures.…","url":"https://papers.specul.com/en/mi-agent-failures-2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/mi-agent-failures-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/mi-agent-failures-2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,7 +100,7 @@
 <div class="fx-top"><span class="fx-badge">Interpretability</span></div>
 <h1>Can Mechanistic Interpretability Help Explain LLM Agent Failures? A Case Study on Web Element Hallucination</h1>
 <p class="fx-entry-lead">Problem: MI has progressed in explaining internal LLM computation but has not demonstrated comparable success in explaining LLM-agent decision failures.<br/>Where the evidence sits: the case study targets web agents hallucinating unavailable actions, applying mechanistic analyses to Qwen2.5-7B-Instruct on live websites; a linear probe on the last prompt token predicts hallucination before generation (0.80 AUC), and steering along the probe direction corrects 85% of hallucinations while disrupting 7% of valid actions.<br/>What the authors say about limits: the probe direction is sensitive to prompt formatting and loses most steering effect after a minor change in action representation; circuit identification is difficult because computation is spread across components and positions and the relied-on information varies by example; one 7B model and one web setting; 0.80 AUC/85% are offline probe results, not a production real-time guard.<br/>What it does not claim: a general agent-failure explainer; that probes solve hallucination; that circuit methods are mature for agents.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>模型 / model</dt><dd>Qwen2.5-7B-Instruct</dd></div><div><dt>场景 / setting</dt><dd>真实网站网页智能体</dd></div><div><dt>探针 / probe</dt><dd>0.80 AUC 预判幻觉</dd></div><div><dt>操控 / steering</dt><dd>纠正 85% 幻觉；破坏 7% 有效动作</dd></div><div><dt>证据位置 / evidence</dt><dd>摘要</dd></div><div><dt>复现状态 / reproduction</dt><dd>未复现</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Model</dt><dd>Qwen2.5-7B-Instruct</dd></div><div><dt>setting</dt><dd>Real website web agent</dd></div><div><dt>probe</dt><dd>0.80 AUC predicting hallucinations</dd></div><div><dt>Steering</dt><dd>Corrects 85% of hallucinations; breaks 7% of effective actions</dd></div><div><dt>Evidence location</dt><dd>Summary</dd></div><div><dt>Reproduction status</dt><dd>Not reproduced</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>We find that a linear probe trained on the last prompt token can predict hallucinations before generation begins (0.80 AUC) and steering along a probe direction corrects 85\% of hallucinations, but disrupts 7\% of valid actions.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://arxiv.org/abs/2611.18514" rel="noopener">https://arxiv.org/abs/2611.18514</a></figcaption>
@@ -152,7 +152,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
