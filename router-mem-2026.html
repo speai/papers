@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Stop When Memory Suffices: Evidence-Conditioned Progressive… · AI 论文","description":"问题：长期记忆系统要么压缩历史导致漏掉时序/因果依赖，要么每次都做深度研究导致延迟高；能不能先低成本检索，再判断证据够不够，够了就停。 证据位置：摘要提出 Router-Mem，先做共享低成本检索前缀，再用轻量 sufficiency router 预测当前证据是否足以提前终止，一次 token 决","url":"https://papers.specul.com/router-mem-2026.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/router-mem-2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/router-mem-2026.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/router-mem-2026.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
