@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Parameter-Efficient Subspace Optimization for LLM… · AI 论文","description":"问题：LoRA 式分析通常只跟踪低维因子，缺少全参数空间里的收敛保证；子空间方法为何有效、何时该探索新子空间，也缺统一解释。 证据位置：摘要提出 PESO 框架，把 LoRA 等现有方法纳入子空间优化的「探索—利用」视角；实例化出的 PESO-LoRA 对诱导更新给出全参数空间收敛保证，并在标准微调","url":"https://papers.specul.com/peso-lora-2026.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/peso-lora-2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/peso-lora-2026.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/peso-lora-2026.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
