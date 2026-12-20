@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Mamba: Linear-Time Sequence Modeling with Selective State… · AI 论文","description":"问题：此前的次二次方架构（线性注意力、门控卷积、结构化状态空间模型）在语言这类离散模态上不如注意力，作者判断关键弱点是不能按内容决定记住或忘掉什么；能不能让 SSM 的参数随输入变化，同时还能高效训练。 证据位置：选择机制在 §3.2，硬件感知的并行扫描在 §3.3，去掉注意力与 MLP 块的简化架","url":"https://papers.specul.com/gu-2023-mamba.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/gu-2023-mamba.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/gu-2023-mamba.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/gu-2023-mamba.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
