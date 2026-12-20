@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Prefix-Tuning: Optimizing Continuous Prompts for Generation · AI 论文","description":"问题：全量微调会改动全部参数，因此每个任务都要存一份完整模型副本；能不能冻住语言模型，只学一小段连续的任务专属向量（前缀），让后续 token 像注意虚拟 token 一样注意它。 证据位置：方法在 §4（含 §4.3 对前缀的重参数化）；主结果在 §6——表 1 是三个 table-to-text","url":"https://papers.specul.com/li-2021-prefix-tuning.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/li-2021-prefix-tuning.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/li-2021-prefix-tuning.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/li-2021-prefix-tuning.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
