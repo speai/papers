@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Can Mechanistic Interpretability Help Explain LLM Agent… · AI 论文","description":"问题：MI 在解释 LLM 内部计算上进展明显，但在解释 LLM 智能体决策失败上还没证明同等有效。 证据位置：摘要聚焦网页智能体“幻觉出不存在的操作”，对 Qwen2.5-7B-Instruct 在真实网站交互做一系列机制分析；最后提示 token 上训练的线性探针可在生成前预测幻觉（0.80 A","url":"https://papers.specul.com/mi-agent-failures-2026.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/mi-agent-failures-2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/mi-agent-failures-2026.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/mi-agent-failures-2026.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
