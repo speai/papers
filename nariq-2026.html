@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks · AI 论文","description":"问题：长程 Agent 任务要在 100K+ token 上下文里连续调用工具，但很多低比特量化只在短网页文本上校准、用困惑度验收；Qwen3.8-27B 已有的 ≤3-bit 量化在 AIME 这类短任务上能追平 BF16，在 DeepSWE 这类长程任务上最多只解出 BF16 的 72%。 证据","url":"https://papers.specul.com/nariq-2026.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/nariq-2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/nariq-2026.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/nariq-2026.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
