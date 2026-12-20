@@ -24,13 +24,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Flamingo: a Visual Language Model for Few-Shot Learning · AI 论文","description":"问题：多模态模型如何用少量标注示例快速适配新任务，并处理任意交错的图文序列。 证据位置：摘要给出三条架构创新：桥接预训练视觉/语言模型、处理交错图文、摄入图像或视频；在大量图像与视频任务上 few-shot SOTA；声称在多个基准上超过用数千倍任务数据微调的模型。 作者自陈局限：模型与数据规模大且","url":"https://papers.specul.com/flamingo-2022.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://papers.specul.com/flamingo-2022.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/flamingo-2022.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/flamingo-2022.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
 </head>
-<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
-     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
-     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
-     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
-     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
-     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
-     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
