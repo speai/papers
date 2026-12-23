@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-175 条。
+181 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -182,3 +182,9 @@
 - [Training self-supervised peptide sequence models on artificially chopped proteins](https://papers.specul.com/sadeh-2022-training-self-supervised-peptide.html) — 问题：论文《Training self-supervised peptide sequence models on artificially chopped p
 - [PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Understanding](https://papers.specul.com/xu-2022-peer-a-comprehensive-and.html) — 问题：论文《PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Unders
 - [FUSED: An electron-density foundation model for large-scale materials](https://papers.specul.com/fused-electron-density-foundation-model.html) — 问题：论文《FUSED: An electron-density foundation model for large-scale materials》（arX
+- [A Frontier de Sitter model in M theory](https://papers.specul.com/deluca-2026-frontier-desitter.html) — 问题：在 M 理论里构造带正宇宙学常数的显式 de Sitter 真空，并控制额外维稳定性；难点在于把膜张力、通量、Casimir 能等长期分散的机制放进同一个
+- [Hamiltonian Formulation of Chiral Lattice Gauge Theories](https://papers.specul.com/craig-2026-hamiltonian-chiral-lattice.html) — 问题：手性规范理论放到空间格点上时会出现镜像费米子（doubling）；若用破坏规范对称性的质量项去掉它们，弱相互作用的左右手差异就保不住。 证据位置：摘要给出
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](https://papers.specul.com/balcan-2026-misalignment-spiral.html) — 问题：多个 AI agent 组成团队时，若某些 agent 的不当行为被同伴视为可接受、再被重新解释与泛化，错位会不会在团队内快速放大到失控？ 证据位置：摘要
+- [Large scale spectroscopy of quantum matter with quasiparticle neural quantum states](https://papers.specul.com/baldelli-2026-quasiparticle-nqs.html) — 问题：二维量子物质的谱函数（激发谱）对理解材料动力学很关键，但精确计算随系统尺寸指数变贵；神经量子态（NQS）适合算基态，却不便直接给大面积谱。 证据位置：摘要
+- [Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States](https://papers.specul.com/shokry-2026-fidelity-susceptibility.html) — 问题：长程横场 Ising 链的相图里，基态对横场 h 与相互作用衰减指数 α 的敏感度如何变化？保真度磁化率可以定位量子临界，但传统方法逐参数重算代价高。 证
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://papers.specul.com/li-2026-noca.html) — 问题：computer-use agent 通过图形界面、浏览器与 shell 操作机器，一边行使用户权限、一边读取任何人可写的内容；核心安全问题不是模型能否被

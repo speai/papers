@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-175 entries.
+181 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -182,3 +182,9 @@
 - [Training self-supervised peptide sequence models on artificially chopped proteins](https://papers.specul.com/sadeh-2022-training-self-supervised-peptide.html) — Problem: "Training self-supervised peptide sequence models on artificially chopp
 - [PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Understanding](https://papers.specul.com/xu-2022-peer-a-comprehensive-and.html) — Problem: "PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Un
 - [FUSED: An electron-density foundation model for large-scale materials](https://papers.specul.com/fused-electron-density-foundation-model.html) — Problem: "FUSED: An electron-density foundation model for large-scale materials"
+- [A Frontier de Sitter model in M theory](https://papers.specul.com/deluca-2026-frontier-desitter.html) — Problem: construct an explicit de Sitter vacuum with a positive cosmological con
+- [Hamiltonian Formulation of Chiral Lattice Gauge Theories](https://papers.specul.com/craig-2026-hamiltonian-chiral-lattice.html) — Problem: putting chiral gauge theories on a spatial lattice introduces mirror fe
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](https://papers.specul.com/balcan-2026-misalignment-spiral.html) — Problem: when AI agents work in teams and one agent’s improper action is viewed 
+- [Large scale spectroscopy of quantum matter with quasiparticle neural quantum states](https://papers.specul.com/baldelli-2026-quasiparticle-nqs.html) — Problem: spectral functions of two-dimensional quantum matter are central to dyn
+- [Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States](https://papers.specul.com/shokry-2026-fidelity-susceptibility.html) — Problem: in the long-range transverse-field Ising chain, how does ground-state s
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://papers.specul.com/li-2026-noca.html) — Problem: computer-use agents act with a user’s authority through the GUI, browse
