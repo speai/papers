@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>QLoRA: Efficient Finetuning of Quantized LLMs · AI 论文</title>
 <meta content="问题：§1 指出对 LLaMA 65B 做常规 16-bit 微调需要 780GB 以上显存，单卡放不下；能不能把基座量化到 4-bit、只训练低秩适配器，同时把任务表现保住。 证据位置：方法在 §3（4-bit NormalFloat、Double Quantization、Paged Optim" name="description"/>
@@ -22,8 +22,8 @@
 <link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
 <link href="papers.css?v=c97085b00432" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"QLoRA: Efficient Finetuning of Quantized LLMs · AI 论文","description":"问题：§1 指出对 LLaMA 65B 做常规 16-bit 微调需要 780GB 以上显存，单卡放不下；能不能把基座量化到 4-bit、只训练低秩适配器，同时把任务表现保住。 证据位置：方法在 §3（4-bit NormalFloat、Double Quantization、Paged Optim","url":"https://papers.specul.com/dettmers-2023-qlora.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://papers.specul.com/dettmers-2023-qlora.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/dettmers-2023-qlora.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/dettmers-2023-qlora.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="brand-compat.css?v=67b460933ebc"/>
-</head>
+<link href="brand-compat.css?v=67b460933ebc" rel="stylesheet"/>
+<link href="https://papers.specul.com/dettmers-2023-qlora.html" hreflang="zh-CN" rel="alternate"/><link href="https://papers.specul.com/en/dettmers-2023-qlora.html" hreflang="en" rel="alternate"/><link href="https://papers.specul.com/dettmers-2023-qlora.html" hreflang="x-default" rel="alternate"/></head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
 <header class="site-header">
