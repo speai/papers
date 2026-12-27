@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-189 条。
+194 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -196,3 +196,8 @@
 - [Agensh: Scaling Organizational Intelligence to 1,024 Agents](https://papers.specul.com/agensh-2026.html) — 问题：多 agent harness 依赖中央 orchestrator 分配任务与协调 worker，其容量限制系统扩展。 方法：Agensh 去中心化自组织
 - [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://papers.specul.com/llm-agents-eda-from-scratch.html) — 问题：商业 EDA 后端工具昂贵且封闭，LLM agent 能否从空目录写出可竞争的后端物理设计工具链。 方法：裸 Codex harness + GPT-6.
 - [Beating Neural Nets with Code](https://papers.specul.com/beating-neural-nets-with-code.html) — 问题：在不使用神经网络、预训练特征和梯度下降的前提下，coding agent 能把 ImageNet 分类做到多好。 方法：给 GPT-6.2 / 6.3 A
+- [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://papers.specul.com/speechreader.html) — 问题：语音 LLM 通常要给文本 LLM 加语音适配层，需要大量配对数据与算力，还会损伤原文本模型能力；能否只用纯文本表示语音，让冻结文本 LLM 直接读、编、
+- [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://papers.specul.com/steergen-wo-tdl.html) — 问题：Agent 护栏常看不到动作的未来后果，拒绝后也只给一句“不行”，模型容易放弃任务或反复犯错。 方法：提出声明式策略语言 WO-TDL（write-onc
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://papers.specul.com/attunekv.html) — 问题：多 Agent 共用同一模型时可转交发送方 KV 缓存避免重复 prefill，但导入缓存依赖发送方语境、未必匹配接收方，且接收方解码时可能只需消息的一部
+- [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://papers.specul.com/memory-as-program.html) — 问题：很多 Agent 记忆系统把检索到的经验当上下文喂给模型，影响动作选择全靠模型解释，记忆只起建议作用，无法显式决定动作可采纳性或候选价值；记忆增长后可迁移
+- [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — 问题：欧洲多语开放模型稀缺，且很多模型英语优先；能否从零训练一套英、法、德、意、西五语高质量开放权重模型。 方法：两个主干共享新分词器与 4.7T token 

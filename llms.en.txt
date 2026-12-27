@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-189 entries.
+194 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -196,3 +196,8 @@
 - [Agensh: Scaling Organizational Intelligence to 1,024 Agents](https://papers.specul.com/agensh-2026.html) — Problem: multi-agent harnesses rely on a central orchestrator to allocate tasks 
 - [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://papers.specul.com/llm-agents-eda-from-scratch.html) — Problem: commercial back-end EDA tools are expensive and closed; can LLM agents 
 - [Beating Neural Nets with Code](https://papers.specul.com/beating-neural-nets-with-code.html) — Problem: how good can ImageNet classification get when a coding agent is barred 
+- [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](https://papers.specul.com/speechreader.html) — Problem: speech LLMs usually adapt a text LLM to speech representations, requiri
+- [Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies](https://papers.specul.com/steergen-wo-tdl.html) — Problem: agent guardrails often miss future consequences of an action and give l
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://papers.specul.com/attunekv.html) — Problem: agents sharing a model can hand over the sender's KV cache to avoid re-
+- [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://papers.specul.com/memory-as-program.html) — Problem: many agent memory systems feed retrieved experience as context, leaving
+- [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — Problem: open models for European languages are scarce and often English-first; 
