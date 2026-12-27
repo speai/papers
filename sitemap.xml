@@ -192,6 +192,11 @@
   <url><loc>https://papers.specul.com/agensh-2026.html</loc></url>
   <url><loc>https://papers.specul.com/llm-agents-eda-from-scratch.html</loc></url>
   <url><loc>https://papers.specul.com/beating-neural-nets-with-code.html</loc></url>
+  <url><loc>https://papers.specul.com/speechreader.html</loc></url>
+  <url><loc>https://papers.specul.com/steergen-wo-tdl.html</loc></url>
+  <url><loc>https://papers.specul.com/attunekv.html</loc></url>
+  <url><loc>https://papers.specul.com/memory-as-program.html</loc></url>
+  <url><loc>https://papers.specul.com/villanova2-technical-report.html</loc></url>
   <url><loc>https://papers.specul.com/2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/abhyankar-2024-infercept-efficient-intercept-support.html</loc></url>
   <url><loc>https://papers.specul.com/en/about.html</loc></url>
@@ -200,6 +205,7 @@
   <url><loc>https://papers.specul.com/en/agent-venus-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/agentbench-2023.html</loc></url>
   <url><loc>https://papers.specul.com/en/aida-2026-cortex-2-0-grounding.html</loc></url>
+  <url><loc>https://papers.specul.com/en/attunekv.html</loc></url>
   <url><loc>https://papers.specul.com/en/awq-2023.html</loc></url>
   <url><loc>https://papers.specul.com/en/bai-2022-constitutional-ai.html</loc></url>
   <url><loc>https://papers.specul.com/en/balcan-2026-misalignment-spiral.html</loc></url>
@@ -291,6 +297,7 @@
   <url><loc>https://papers.specul.com/en/locate-steer-improve-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/lora-forgets-2024.html</loc></url>
   <url><loc>https://papers.specul.com/en/mamba2-2024.html</loc></url>
+  <url><loc>https://papers.specul.com/en/memory-as-program.html</loc></url>
   <url><loc>https://papers.specul.com/en/mi-agent-failures-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/minimax01-2025.html</loc></url>
   <url><loc>https://papers.specul.com/en/miniskydive-2026.html</loc></url>
@@ -338,6 +345,8 @@
   <url><loc>https://papers.specul.com/en/shokry-2026-fidelity-susceptibility.html</loc></url>
   <url><loc>https://papers.specul.com/en/sk-bench-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/song-2025-hume-introducing-system-2.html</loc></url>
+  <url><loc>https://papers.specul.com/en/speechreader.html</loc></url>
+  <url><loc>https://papers.specul.com/en/steergen-wo-tdl.html</loc></url>
   <url><loc>https://papers.specul.com/en/strategist-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/sturmfels-2020-profile-prediction-an-alignment.html</loc></url>
   <url><loc>https://papers.specul.com/en/su-2021-roformer.html</loc></url>
@@ -355,6 +364,7 @@
   <url><loc>https://papers.specul.com/en/transfusion-2024.html</loc></url>
   <url><loc>https://papers.specul.com/en/unim-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/vaswani-2017-attention.html</loc></url>
+  <url><loc>https://papers.specul.com/en/villanova2-technical-report.html</loc></url>
   <url><loc>https://papers.specul.com/en/vo-2026-beyond-behaviour-a-stimulus.html</loc></url>
   <url><loc>https://papers.specul.com/en/voyager-2023.html</loc></url>
   <url><loc>https://papers.specul.com/en/wang-2022-self-consistency.html</loc></url>
