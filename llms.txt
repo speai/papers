@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-187 条。
+189 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -194,3 +194,5 @@
 - [The Harness: One Agent Harness for Anything that Acts](https://papers.specul.com/the-harness-2026.html) — 问题：每个桌面/机器人/游戏环境各写一套 agent harness，动作接口与技能无法复用。 方法：统一动作接口与可复用技能库；Fast 模式接近反射式（约 
 - [Nanolize Code with Agents](https://papers.specul.com/nanolize-2026.html) — 问题：开源库多年累积可选功能、兼容层与分散抽象，agent 写代码进一步放大膨胀，拉高理解/修改/运行的 token 成本；只压缩行数不能去除结构冗余。 方法：
 - [Agensh: Scaling Organizational Intelligence to 1,024 Agents](https://papers.specul.com/agensh-2026.html) — 问题：多 agent harness 依赖中央 orchestrator 分配任务与协调 worker，其容量限制系统扩展。 方法：Agensh 去中心化自组织
+- [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://papers.specul.com/llm-agents-eda-from-scratch.html) — 问题：商业 EDA 后端工具昂贵且封闭，LLM agent 能否从空目录写出可竞争的后端物理设计工具链。 方法：裸 Codex harness + GPT-6.
+- [Beating Neural Nets with Code](https://papers.specul.com/beating-neural-nets-with-code.html) — 问题：在不使用神经网络、预训练特征和梯度下降的前提下，coding agent 能把 ImageNet 分类做到多好。 方法：给 GPT-6.2 / 6.3 A

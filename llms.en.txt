@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-187 entries.
+189 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -194,3 +194,5 @@
 - [The Harness: One Agent Harness for Anything that Acts](https://papers.specul.com/the-harness-2026.html) — Problem: separate agent harnesses for desktop, robotics and games duplicate acti
 - [Nanolize Code with Agents](https://papers.specul.com/nanolize-2026.html) — Problem: open-source libraries accumulate optional features, compatibility layer
 - [Agensh: Scaling Organizational Intelligence to 1,024 Agents](https://papers.specul.com/agensh-2026.html) — Problem: multi-agent harnesses rely on a central orchestrator to allocate tasks 
+- [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://papers.specul.com/llm-agents-eda-from-scratch.html) — Problem: commercial back-end EDA tools are expensive and closed; can LLM agents 
+- [Beating Neural Nets with Code](https://papers.specul.com/beating-neural-nets-with-code.html) — Problem: how good can ImageNet classification get when a coding agent is barred 
