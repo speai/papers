@@ -197,6 +197,8 @@
   <url><loc>https://papers.specul.com/attunekv.html</loc></url>
   <url><loc>https://papers.specul.com/memory-as-program.html</loc></url>
   <url><loc>https://papers.specul.com/villanova2-technical-report.html</loc></url>
+  <url><loc>https://papers.specul.com/openai-strong-bsd-2026.html</loc></url>
+  <url><loc>https://papers.specul.com/blink-static-embeddings.html</loc></url>
   <url><loc>https://papers.specul.com/2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/abhyankar-2024-infercept-efficient-intercept-support.html</loc></url>
   <url><loc>https://papers.specul.com/en/about.html</loc></url>
@@ -216,6 +218,7 @@
   <url><loc>https://papers.specul.com/en/beating-neural-nets-with-code.html</loc></url>
   <url><loc>https://papers.specul.com/en/bernini-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/bitnet158-2024.html</loc></url>
+  <url><loc>https://papers.specul.com/en/blink-static-embeddings.html</loc></url>
   <url><loc>https://papers.specul.com/en/blip2-2023.html</loc></url>
   <url><loc>https://papers.specul.com/en/brown-2020-gpt3.html</loc></url>
   <url><loc>https://papers.specul.com/en/chain-dora-2026.html</loc></url>
@@ -314,6 +317,7 @@
   <url><loc>https://papers.specul.com/en/obm-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/oh-2024-amplifying-training-data-exposure.html</loc></url>
   <url><loc>https://papers.specul.com/en/omni-diffusion-2026.html</loc></url>
+  <url><loc>https://papers.specul.com/en/openai-strong-bsd-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/orpo-2024.html</loc></url>
   <url><loc>https://papers.specul.com/en/osworld-2024.html</loc></url>
   <url><loc>https://papers.specul.com/en/ouyang-2022-instructgpt.html</loc></url>
@@ -395,8 +399,8 @@
   <url><loc>https://papers.specul.com/en/zhou-2025-elbo-t2ialign-a-generic.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhou-2026-position-llm-serving-needs.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhu-2024-proxy-rlhf-decoupling-generation.html</loc></url>
-  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
 </urlset>

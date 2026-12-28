@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-194 entries.
+196 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -201,3 +201,5 @@
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://papers.specul.com/attunekv.html) — Problem: agents sharing a model can hand over the sender's KV cache to avoid re-
 - [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://papers.specul.com/memory-as-program.html) — Problem: many agent memory systems feed retrieved experience as context, leaving
 - [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — Problem: open models for European languages are scarce and often English-first; 
+- [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q (and seven companion manuscripts)](https://papers.specul.com/openai-strong-bsd-2026.html) — Problem: BSD predicts only that the order of vanishing of the L-function at 1 eq
+- [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — Problem: static embeddings have no attention or feed-forward layers and are orde

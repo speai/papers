@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-194 条。
+196 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -201,3 +201,5 @@
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://papers.specul.com/attunekv.html) — 问题：多 Agent 共用同一模型时可转交发送方 KV 缓存避免重复 prefill，但导入缓存依赖发送方语境、未必匹配接收方，且接收方解码时可能只需消息的一部
 - [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](https://papers.specul.com/memory-as-program.html) — 问题：很多 Agent 记忆系统把检索到的经验当上下文喂给模型，影响动作选择全靠模型解释，记忆只起建议作用，无法显式决定动作可采纳性或候选价值；记忆增长后可迁移
 - [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — 问题：欧洲多语开放模型稀缺，且很多模型英语优先；能否从零训练一套英、法、德、意、西五语高质量开放权重模型。 方法：两个主干共享新分词器与 4.7T token 
+- [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q（及 7 篇同批手稿）](https://papers.specul.com/openai-strong-bsd-2026.html) — 问题：BSD 猜想只预测 L 函数在 1 的消失阶等于 Mordell–Weil 秩，首项系数是否等于完整 BSD 公式预测值？ 方法：12-25 新增 fam
+- [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — 问题：静态 embedding 没有 attention/前馈层，速度比 transformer 编码器快几个数量级；能否用一套可复制的配方，把英文、多语、代码
