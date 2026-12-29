@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-196 entries.
+197 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -203,3 +203,4 @@
 - [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — Problem: open models for European languages are scarce and often English-first; 
 - [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q (and seven companion manuscripts)](https://papers.specul.com/openai-strong-bsd-2026.html) — Problem: BSD predicts only that the order of vanishing of the L-function at 1 eq
 - [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — Problem: static embeddings have no attention or feed-forward layers and are orde
+- [MARINER: Multi-Epoch Data Mixing for Practical LLM Training](https://papers.specul.com/mariner-multi-epoch-mixing.html) — Problem: existing data-mixing methods assume single-epoch training and ignore re

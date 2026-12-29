@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-196 条。
+197 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -203,3 +203,4 @@
 - [Villanova2: Building Competitive Open LLMs for Five European Languages](https://papers.specul.com/villanova2-technical-report.html) — 问题：欧洲多语开放模型稀缺，且很多模型英语优先；能否从零训练一套英、法、德、意、西五语高质量开放权重模型。 方法：两个主干共享新分词器与 4.7T token 
 - [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q（及 7 篇同批手稿）](https://papers.specul.com/openai-strong-bsd-2026.html) — 问题：BSD 猜想只预测 L 函数在 1 的消失阶等于 Mordell–Weil 秩，首项系数是否等于完整 BSD 公式预测值？ 方法：12-25 新增 fam
 - [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — 问题：静态 embedding 没有 attention/前馈层，速度比 transformer 编码器快几个数量级；能否用一套可复制的配方，把英文、多语、代码
+- [MARINER: Multi-Epoch Data Mixing for Practical LLM Training](https://papers.specul.com/mariner-multi-epoch-mixing.html) — 问题：现有数据配比方法只按单 epoch 设计，忽略了多 epoch 训练中数据重复使用与收益饱和；实际预训练又常常 epoch 数大于 1，如何按 token
