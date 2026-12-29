@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-197 entries.
+200 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -121,6 +121,9 @@
 - [FineDiffusion: Scaling up Diffusion Models for Fine-grained Image Generation with 10,000 Classes](https://papers.specul.com/pan-2024-finediffusion-scaling-up-diffusion.html) — Problem: "FineDiffusion: Scaling up Diffusion Models for Fine-grained Image Gene
 - [Measuring memorization in RLHF for code completion](https://papers.specul.com/pappu-2024-measuring-memorization-in-rlhf.html) — Problem: "Measuring memorization in RLHF for code completion" (arXiv:2406.11715,
 - [Parameter-Efficient Subspace Optimization for LLM Fine-Tuning](https://papers.specul.com/peso-lora-2026.html) — Problem: LoRA-style analyses usually track only low-dimensional factors and lack
+- [AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](https://papers.specul.com/zhang-2023-adalora.html) — Problem: common low-rank fine-tuning methods distribute the incremental-update b
+- [DoRA: Weight-Decomposed Low-Rank Adaptation](https://papers.specul.com/liu-2024-dora.html) — Problem: LoRA and its variants avoid extra inference cost, but an accuracy gap t
+- [Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning](https://papers.specul.com/liu-2022-ia3.html) — Problem: few-shot in-context learning (ICL) reprocesses all training examples fo
 - [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://papers.specul.com/qwen-vla-2026.html) — Problem: embodied intelligence is often split into task-specific models for mani
 - [Qwen2.5-VL Technical Report](https://papers.specul.com/qwen25-vl-2025.html) — Problem: vision-language models often resize images to a fixed resolution and sa
 - [Qwen3 Technical Report](https://papers.specul.com/qwen3-2025.html) — Problem: reasoning models and chat models are usually separate weights, forcing 

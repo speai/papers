@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-197 条。
+200 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -121,6 +121,9 @@
 - [FineDiffusion: Scaling up Diffusion Models for Fine-grained Image Generation with 10,000 Classes](https://papers.specul.com/pan-2024-finediffusion-scaling-up-diffusion.html) — 问题：论文《FineDiffusion: Scaling up Diffusion Models for Fine-grained Image Generati
 - [Measuring memorization in RLHF for code completion](https://papers.specul.com/pappu-2024-measuring-memorization-in-rlhf.html) — 问题：论文《Measuring memorization in RLHF for code completion》（arXiv:2406.11715，2024-
 - [Parameter-Efficient Subspace Optimization for LLM Fine-Tuning](https://papers.specul.com/peso-lora-2026.html) — 问题：LoRA 式分析通常只跟踪低维因子，缺少全参数空间里的收敛保证；子空间方法为何有效、何时该探索新子空间，也缺统一解释。 证据位置：摘要提出 PESO 框架
+- [AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning](https://papers.specul.com/zhang-2023-adalora.html) — 问题：常见的低秩微调把增量更新的参数预算平均分给所有权重矩阵，忽视不同权重参数的重要性差异，微调效果因此次优。 证据位置：摘要把问题写在开头两句；AdaLoRA
+- [DoRA: Weight-Decomposed Low-Rank Adaptation](https://papers.specul.com/liu-2024-dora.html) — 问题：LoRA 及其变体虽无额外推理开销，但与全参数微调（FT）之间常存在精度差距，差距从何而来缺少分析。 证据位置：摘要先提出权重分解分析，比较 FT 与 L
+- [Few-Shot Parameter-Efficient Fine-Tuning is Better and Cheaper than In-Context Learning](https://papers.specul.com/liu-2022-ia3.html) — 问题：少样本上下文学习（ICL）每次预测都要重新处理全部示例，计算、内存与存储成本高；参数高效微调（PEFT）是替代路线，但二者缺少同条件严格对照。 证据位置：
 - [Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://papers.specul.com/qwen-vla-2026.html) — 问题：具身智能常按任务训专用模型（操作、导航各一套），能力碎片化，跨任务/环境/本体泛化有限。 证据位置：摘要给出 Qwen-VLA，把 Qwen 视觉语言栈经
 - [Qwen2.5-VL Technical Report](https://papers.specul.com/qwen25-vl-2025.html) — 问题：视觉语言模型常把图片缩放到固定分辨率、视频按固定帧率采样，导致小字、表格、长视频事件定位失真；能不能原生长分辨率、原生长时序。 证据位置：摘要提出动态分辨
 - [Qwen3 Technical Report](https://papers.specul.com/qwen3-2025.html) — 问题：推理模型与聊天模型通常是两套权重，用户要在「想得深」和「答得快」之间切换；能不能用一套模型、一个框架同时提供两种模式，并给推理预算。 证据位置：摘要给出 
