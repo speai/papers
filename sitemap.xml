@@ -117,6 +117,9 @@
   <url><loc>https://papers.specul.com/pan-2024-finediffusion-scaling-up-diffusion.html</loc></url>
   <url><loc>https://papers.specul.com/pappu-2024-measuring-memorization-in-rlhf.html</loc></url>
   <url><loc>https://papers.specul.com/peso-lora-2026.html</loc></url>
+  <url><loc>https://papers.specul.com/zhang-2023-adalora.html</loc></url>
+  <url><loc>https://papers.specul.com/liu-2024-dora.html</loc></url>
+  <url><loc>https://papers.specul.com/liu-2022-ia3.html</loc></url>
   <url><loc>https://papers.specul.com/qwen-vla-2026.html</loc></url>
   <url><loc>https://papers.specul.com/qwen25-vl-2025.html</loc></url>
   <url><loc>https://papers.specul.com/qwen3-2025.html</loc></url>
@@ -292,7 +295,9 @@
   <url><loc>https://papers.specul.com/en/li-2021-prefix-tuning.html</loc></url>
   <url><loc>https://papers.specul.com/en/li-2026-noca.html</loc></url>
   <url><loc>https://papers.specul.com/en/ling-ring-26-2026.html</loc></url>
+  <url><loc>https://papers.specul.com/en/liu-2022-ia3.html</loc></url>
   <url><loc>https://papers.specul.com/en/liu-2023-diffusion-cocktail-mixing-domain.html</loc></url>
+  <url><loc>https://papers.specul.com/en/liu-2024-dora.html</loc></url>
   <url><loc>https://papers.specul.com/en/liu-2025-chineseharm-bench-a-chinese.html</loc></url>
   <url><loc>https://papers.specul.com/en/liveact-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/llama3-2024.html</loc></url>
@@ -393,6 +398,7 @@
   <url><loc>https://papers.specul.com/en/yuan-2024-probelm-plausibility-ranking-evaluation.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhang-2022-ontoprotein-protein-pretraining-with.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhang-2023-a-survey-of-diffusion.html</loc></url>
+  <url><loc>https://papers.specul.com/en/zhang-2023-adalora.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhang-2024-structure-informed-protein-language.html</loc></url>
   <url><loc>https://papers.specul.com/en/zheng-2023-ccpl-cross-modal-contrastive.html</loc></url>
   <url><loc>https://papers.specul.com/en/zheng-2024-esm-all-atom-multi.html</loc></url>
@@ -401,8 +407,8 @@
   <url><loc>https://papers.specul.com/en/zhou-2025-elbo-t2ialign-a-generic.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhou-2026-position-llm-serving-needs.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhu-2024-proxy-rlhf-decoupling-generation.html</loc></url>
-  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
 </urlset>
