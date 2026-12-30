@@ -203,6 +203,8 @@
   <url><loc>https://papers.specul.com/openai-strong-bsd-2026.html</loc></url>
   <url><loc>https://papers.specul.com/blink-static-embeddings.html</loc></url>
   <url><loc>https://papers.specul.com/mariner-multi-epoch-mixing.html</loc></url>
+  <url><loc>https://papers.specul.com/llada3-live-full-duplex.html</loc></url>
+  <url><loc>https://papers.specul.com/reelvolve-code-video-agents.html</loc></url>
   <url><loc>https://papers.specul.com/2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/abhyankar-2024-infercept-efficient-intercept-support.html</loc></url>
   <url><loc>https://papers.specul.com/en/about.html</loc></url>
@@ -300,6 +302,7 @@
   <url><loc>https://papers.specul.com/en/liu-2024-dora.html</loc></url>
   <url><loc>https://papers.specul.com/en/liu-2025-chineseharm-bench-a-chinese.html</loc></url>
   <url><loc>https://papers.specul.com/en/liveact-2026.html</loc></url>
+  <url><loc>https://papers.specul.com/en/llada3-live-full-duplex.html</loc></url>
   <url><loc>https://papers.specul.com/en/llama3-2024.html</loc></url>
   <url><loc>https://papers.specul.com/en/llava-2023.html</loc></url>
   <url><loc>https://papers.specul.com/en/llm-agents-eda-from-scratch.html</loc></url>
@@ -340,6 +343,7 @@
   <url><loc>https://papers.specul.com/en/radford-2021-clip.html</loc></url>
   <url><loc>https://papers.specul.com/en/radford-2022-whisper.html</loc></url>
   <url><loc>https://papers.specul.com/en/rafailov-2023-dpo.html</loc></url>
+  <url><loc>https://papers.specul.com/en/reelvolve-code-video-agents.html</loc></url>
   <url><loc>https://papers.specul.com/en/relay-bench-2026.html</loc></url>
   <url><loc>https://papers.specul.com/en/rombach-2022-ldm.html</loc></url>
   <url><loc>https://papers.specul.com/en/router-mem-2026.html</loc></url>
@@ -407,8 +411,8 @@
   <url><loc>https://papers.specul.com/en/zhou-2025-elbo-t2ialign-a-generic.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhou-2026-position-llm-serving-needs.html</loc></url>
   <url><loc>https://papers.specul.com/en/zhu-2024-proxy-rlhf-decoupling-generation.html</loc></url>
-  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
-  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-29</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
+  <url><loc>https://papers.specul.com/en/deep-reads/reading-papers-evidence.html</loc><lastmod>2026-12-30</lastmod><priority>0.4</priority></url>
 </urlset>

@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-200 entries.
+202 entries.
 
 - [Directory](https://papers.specul.com/index.html)
 - [How to use](https://papers.specul.com/about.html)
@@ -207,3 +207,5 @@
 - [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q (and seven companion manuscripts)](https://papers.specul.com/openai-strong-bsd-2026.html) — Problem: BSD predicts only that the order of vanishing of the L-function at 1 eq
 - [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — Problem: static embeddings have no attention or feed-forward layers and are orde
 - [MARINER: Multi-Epoch Data Mixing for Practical LLM Training](https://papers.specul.com/mariner-multi-epoch-mixing.html) — Problem: existing data-mixing methods assume single-epoch training and ignore re
+- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://papers.specul.com/llada3-live-full-duplex.html) — Problem: a full-duplex speech model must decide whether to listen, stay silent, 
+- [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://papers.specul.com/reelvolve-code-video-agents.html) — Problem: code-video agents stage scenes with 3D programs and render proxy videos

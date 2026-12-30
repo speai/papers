@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-200 条。
+202 条。
 
 - [目录](https://papers.specul.com/index.html)
 - [怎么用](https://papers.specul.com/about.html)
@@ -207,3 +207,5 @@
 - [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over Q（及 7 篇同批手稿）](https://papers.specul.com/openai-strong-bsd-2026.html) — 问题：BSD 猜想只预测 L 函数在 1 的消失阶等于 Mordell–Weil 秩，首项系数是否等于完整 BSD 公式预测值？ 方法：12-25 新增 fam
 - [Blink’s Awakening: A Recipe for Fast Static Embedding Models](https://papers.specul.com/blink-static-embeddings.html) — 问题：静态 embedding 没有 attention/前馈层，速度比 transformer 编码器快几个数量级；能否用一套可复制的配方，把英文、多语、代码
 - [MARINER: Multi-Epoch Data Mixing for Practical LLM Training](https://papers.specul.com/mariner-multi-epoch-mixing.html) — 问题：现有数据配比方法只按单 epoch 设计，忽略了多 epoch 训练中数据重复使用与收益饱和；实际预训练又常常 epoch 数大于 1，如何按 token
+- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://papers.specul.com/llada3-live-full-duplex.html) — 问题：全双工语音模型要在用户停顿、附和与打断时正确决定听、沉默、回应或确认，还要把搜索/computer-use 等耗时任务交给后台 Agent，同时不中断对话
+- [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://papers.specul.com/reelvolve-code-video-agents.html) — 问题：代码-视频 Agent 用 3D 程序搭景并渲染代理视频来引导视频模型，但代码与视频模型之间常出现「跟得不够」或「跟得太死」：视频偏离代码规定的交互时序，
